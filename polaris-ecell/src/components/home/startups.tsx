@@ -1,8 +1,42 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
 import { startups } from "@/lib/data";
 
 export function HomeStartups() {
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const [hasInteracted, setHasInteracted] = useState(false);
+
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (!el || hasInteracted) return;
+
+    let animationId: number;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced) return;
+
+    const tick = () => {
+      el.scrollLeft += 1;
+      if (el.scrollLeft >= el.scrollWidth / 2) {
+        el.scrollLeft -= el.scrollWidth / 2;
+      }
+      animationId = requestAnimationFrame(tick);
+    };
+
+    animationId = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(animationId);
+  }, [hasInteracted]);
+
+  const handleInteraction = () => {
+    if (!hasInteracted) {
+      setHasInteracted(true);
+    }
+  };
+
+  const allStartups = [...startups, ...startups];
+
   return (
     <section className="relative z-[2] border-y border-line bg-ink/40 py-20 backdrop-blur-[2px] sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
@@ -23,16 +57,22 @@ export function HomeStartups() {
           </Link>
         </Reveal>
 
-        <div className="mt-10 flex snap-x gap-4 overflow-x-auto pb-4">
-          {startups.map((startup) => (
+        <div
+          ref={scrollRef}
+          onWheel={handleInteraction}
+          onTouchStart={handleInteraction}
+          onPointerDown={handleInteraction}
+          className="mt-10 flex gap-4 overflow-x-auto pb-4"
+        >
+          {allStartups.map((startup, idx) => (
             <article
-              key={startup.name}
-              className="w-[85vw] shrink-0 snap-start border border-line bg-ink-2 p-6 sm:w-[380px]"
+              key={`${startup.name}-${idx}`}
+              className="w-[85vw] shrink-0 border border-line bg-ink-2 p-6 sm:w-[380px]"
             >
               <div className="flex gap-2">
                 {startup.tags.map((tag) => (
                   <span
-                    key={tag}
+                    key={`${startup.name}-${tag}-${idx}`}
                     className="font-mono text-[10px] tracking-[0.16em] text-cyan uppercase"
                   >
                     {tag}

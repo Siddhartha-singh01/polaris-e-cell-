@@ -21,7 +21,7 @@ export function HomeManifesto() {
         </p>
         <p className="mt-5 text-base leading-8 text-mute">
           Polaris was not built to mass-produce engineers. It was built to
-          mass-produce founders — Applied AI, Product, Cloud. YC already showed
+          mass-produce founders across Applied AI, Product, and Cloud. YC already showed
           up. Demo Day already happened. VibeCon already put Anthropic, Stripe
           and Razorpay in the same room. The E-cell is where that gets loud
           every week.

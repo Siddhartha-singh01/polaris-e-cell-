@@ -102,12 +102,10 @@ export function WebGLStage() {
       alpha: false,
       powerPreference: "high-performance",
     });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, mobile ? 1.25 : 1.75));
+    // Cap pixel ratio to 1 for performance to fix lag on high-res screens
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1));
     renderer.setClearColor(0x050507, 1);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
-    renderer.domElement.style.width = "100%";
-    renderer.domElement.style.height = "100%";
-    renderer.domElement.style.display = "block";
     host.appendChild(renderer.domElement);
 
     const scene = new THREE.Scene();
@@ -218,9 +216,10 @@ export function WebGLStage() {
     };
 
     const resize = () => {
-      const w = host.clientWidth || window.innerWidth;
-      const h = host.clientHeight || window.innerHeight;
-      renderer.setSize(w, h, false);
+      // Use actual window dimensions to prevent distortion/stretching
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      renderer.setSize(w, h);
       camera.aspect = w / h;
       camera.updateProjectionMatrix();
     };
@@ -292,7 +291,7 @@ export function WebGLStage() {
     <div
       ref={hostRef}
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 z-0"
+      className="pointer-events-none fixed inset-0 z-0 w-screen h-screen overflow-hidden"
     />
   );
 }

@@ -27,7 +27,7 @@ export default function JoinPage() {
             </li>
             <li>
               <span className="text-paper">02.</span> If you’re joining, you get
-              a 15-min vibe check — not a case round.
+              a 15-min vibe check, not a case round.
             </li>
             <li>
               <span className="text-paper">03.</span> If you’re pitching, we

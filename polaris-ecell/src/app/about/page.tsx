@@ -9,7 +9,7 @@ import { ecosystem, tracks } from "@/lib/data";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "E-Cell Polaris is the founder club of Polaris School of Technology — a Gen Z engineering college in Bengaluru.",
+    "E-Cell Polaris is the founder club of Polaris School of Technology, a Gen Z engineering college in Bengaluru.",
 };
 
 export default function AboutPage() {
@@ -26,7 +26,7 @@ export default function AboutPage() {
         <Reveal>
           <Image
             src={ECELL_LOGO}
-            alt="E-Cell Polaris seal — Break through constants"
+            alt="E-Cell Polaris seal · Break through constants"
             width={420}
             height={420}
             className="mx-auto w-56 rounded-full sm:w-72"
@@ -45,7 +45,7 @@ export default function AboutPage() {
             </p>
             <p>
               The gap is not “awareness of entrepreneurship.” The gap is a
-              room, a cadence, and a brand that feels like this campus — Gen Z,
+              room, a cadence, and a brand that feels like this campus: Gen Z,
               product-native, allergic to brochure copy.
             </p>
             <p>
@@ -99,7 +99,7 @@ export default function AboutPage() {
           ))}
         </div>
         <p className="mt-6 text-sm text-mute">
-          Names from the public Polaris campus orbit — not a claim that they run
+          Names from the public Polaris campus orbit, not a claim that they run
           the cell. The point: you do not need to wait for an IIT alumni
           network to get in the room.
         </p>

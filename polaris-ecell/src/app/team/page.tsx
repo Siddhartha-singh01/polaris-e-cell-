@@ -25,8 +25,8 @@ export default function TeamPage() {
             Want in?
           </h2>
           <p className="mt-3 max-w-xl text-sm leading-7 text-mute">
-            The core is live. The cell still has room — events, design, web,
-            outreach, community. Bring a skill. Take a seat.
+            The core is live. The cell still has room for events, design, web,
+            outreach, and community. Bring a skill. Take a seat.
           </p>
           <div className="mt-6">
             <MagneticButton href="/join">Join the cell</MagneticButton>

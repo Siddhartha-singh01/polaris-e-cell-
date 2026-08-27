@@ -47,7 +47,7 @@ export function HomeHero() {
             <LogoMark
               size={420}
               priority
-              alt="E-Cell Polaris — Break through constants"
+              alt="E-Cell Polaris · Break through constants"
               className="h-32 w-32 sm:h-44 sm:w-44 lg:h-56 lg:w-56"
             />
           </motion.div>

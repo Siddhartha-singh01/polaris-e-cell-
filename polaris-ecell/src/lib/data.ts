@@ -26,9 +26,9 @@ export const navLinks = [
 
 export const stats = [
   { value: 6, suffix: "", label: "student startups already shipping" },
-  { value: 12, suffix: "", label: "countries with year-1 internships" },
-  { value: 50, prefix: "₹", suffix: "k", label: "average monthly stipend on campus" },
-  { value: 2026, suffix: "", label: "founding year. we are day one." },
+  { value: 100, suffix: "M$", label: "Polaris Startup Credits" },
+  { value: 6, suffix: " Digit", label: "students crossing revenue" },
+  { value: 2025, suffix: "", label: "founding year. we are day one." },
 ] as const;
 
 export const journey = [
@@ -50,7 +50,7 @@ export const journey = [
   {
     code: "04",
     title: "SHIP",
-    body: "Real users. Real internships. Real products in AI, PM and cloud — from year one.",
+    body: "Real users. Real internships. Real products in AI, PM and cloud from year one.",
   },
   {
     code: "05",
@@ -67,7 +67,7 @@ export const initiatives = [
     blurb:
       "Our two-day north star. Founders, operators and students in one room. Talks, builds, and a closing pitch that actually matters.",
     detail:
-      "Think E-Summit energy without the 2014 conference cosplay. Polar Summit is built like a festival: stages, late-night build rooms, founder AMAs, and a closing Pitch Night with people who write cheques — or at least reply to emails.",
+      "Think E-Summit energy without the 2014 conference cosplay. Polar Summit is built like a festival: stages, late-night build rooms, founder AMAs, and a closing Pitch Night with people who write cheques, or at least reply to emails.",
     image: "/images/summit.jpg",
     format: "2 days · campus + livestream",
   },
@@ -89,7 +89,7 @@ export const initiatives = [
     blurb:
       "Seven days. Idea to landing page to first users. Designers, PMs and engineers locked in.",
     detail:
-      "A sprint, not a seminar. Teams form on day one. Mentors drop in nightly. You ship something people can click by Saturday. Sunday is demo day — then we keep the ones that refuse to die.",
+      "A sprint, not a seminar. Teams form on day one. Mentors drop in nightly. You ship something people can click by Saturday. Sunday is demo day, then we keep the ones that refuse to die.",
     image: "/images/build-week.jpg",
     format: "7 days · overnight optional",
   },
@@ -98,9 +98,9 @@ export const initiatives = [
     title: "Office Hours",
     kicker: "Mentorship",
     blurb:
-      "Book a slot. Bring the messy version. Product, pitch, pricing, first-hire — we will not do the TED talk.",
+      "Book a slot. Bring the messy version. Product, pitch, pricing, first-hire. We will not do the TED talk.",
     detail:
-      "Weekly, bookable, 25 minutes. Alumni operators, campus founders, and people who have sat in rooms Polaris already opened — Blume, Sequoia-orbit, GrowthSchool, founder offices. Come with a question, leave with a next step.",
+      "Weekly, bookable, 25 minutes. Alumni operators, campus founders, and people who have sat in rooms Polaris already opened: Blume, Sequoia-orbit, GrowthSchool, founder offices. Come with a question, leave with a next step.",
     image: "/images/founder-circle.jpg",
     format: "Weekly · 25 min slots",
   },
@@ -120,7 +120,7 @@ export const initiatives = [
     title: "Intern Board",
     kicker: "Talent",
     blurb:
-      "Polaris students already intern from year one. We turn that into a pipeline for startups — campus and beyond.",
+      "Polaris students already intern from year one. We turn that into a pipeline for startups, campus and beyond.",
     detail:
       "A living board of roles from student startups, Bangalore operators, and remote teams. If you are hiring, you post. If you want in, you apply. No 200-page brochure. Just work.",
     image: "/images/bangalore-night.jpg",
@@ -139,13 +139,37 @@ export const startups = [
     tags: ["EdTech", "AI"],
   },
   {
+    name: "Sharesaathi",
+    founders: "Saahi Dubey",
+    batch: "First year",
+    oneLiner: "India's best AI powered platform to invest in private equity.",
+    traction: "1.5 cr GMV in 1 month",
+    tags: ["FinTech", "AI"],
+  },
+  {
     name: "MergeShip",
-    founders: "Tuhin, Soumya & Harshita",
+    founders: "Coder's OG",
     batch: "First year",
     oneLiner:
       "Open-source workflow OS for contributors and maintainers.",
     traction: "Built in 24h · pitched to Z47 from 230+ teams",
     tags: ["Open Source", "DevTools"],
+  },
+  {
+    name: "ParkCity",
+    founders: "Manav Nayak",
+    batch: "First year (Project 1)",
+    oneLiner: "A premium parking discovery app that helps find, compare, navigate and list parking spaces.",
+    traction: "Active beta",
+    tags: ["Mobility", "Consumer"],
+  },
+  {
+    name: "WanderMesh",
+    founders: "Manav Nayak",
+    batch: "First year (Project 2)",
+    oneLiner: "An invite only travel community curating experiences for a curated group of people.",
+    traction: "Invite-only community",
+    tags: ["Travel", "Community"],
   },
   {
     name: "Ejected Q",
@@ -253,7 +277,7 @@ export const events = [
 ];
 
 export const ycQuote = {
-  text: "We look at the founders. We’re looking for people who are builders — not just coming up with ideas, going out in the world and making them happen. That’s exactly what you’re teaching at Polaris.",
+  text: "We look at the founders. We’re looking for people who are builders, not just coming up with ideas, but going out in the world and making them happen. That’s exactly what you’re teaching at Polaris.",
   name: "Jared Friedman",
   org: "Partner, Y Combinator",
 } as const;

@@ -53,7 +53,7 @@ export default function StartupsPage() {
             Got a company? Get on the wall.
           </h2>
           <p className="mt-3 max-w-xl text-sm leading-6 text-mute">
-            Any Polaris founder — ideation to live — can list. We do not need
+            Any Polaris founder from ideation to live can list. We do not need
             your CIN. We need a URL or a demo.
           </p>
           <div className="mt-6">
