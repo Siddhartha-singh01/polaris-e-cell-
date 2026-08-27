@@ -4,12 +4,12 @@ import { cn } from "@/lib/cn";
 type Props = {
   href: string;
   children: React.ReactNode;
-  variant?: "lime" | "ghost" | "paper";
+  variant?: "brand" | "ghost" | "paper";
   className?: string;
 };
 
 const styles = {
-  lime: "bg-lime text-ink",
+  brand: "bg-brand text-ink",
   ghost: "border border-line bg-transparent text-paper",
   paper: "bg-paper text-ink",
 };
@@ -17,7 +17,7 @@ const styles = {
 export function MagneticButton({
   href,
   children,
-  variant = "lime",
+  variant = "brand",
   className,
 }: Props) {
   return (

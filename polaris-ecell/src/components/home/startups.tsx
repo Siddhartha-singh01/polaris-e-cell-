@@ -42,7 +42,7 @@ export function HomeStartups() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="font-mono text-[11px] tracking-[0.28em] text-lime uppercase">
+            <p className="font-mono text-[11px] tracking-[0.28em] text-brand uppercase">
               004 · Already shipping
             </p>
             <h2 className="font-display mt-4 max-w-2xl text-4xl font-extrabold tracking-tight sm:text-5xl">
@@ -51,7 +51,7 @@ export function HomeStartups() {
           </div>
           <Link
             href="/startups"
-            className="font-mono text-[11px] tracking-[0.2em] text-mute uppercase hover:text-lime"
+            className="font-mono text-[11px] tracking-[0.2em] text-mute uppercase hover:text-brand"
           >
             Directory →
           </Link>
@@ -85,7 +85,7 @@ export function HomeStartups() {
               <p className="mt-3 text-sm leading-6 text-mute">
                 {startup.oneLiner}
               </p>
-              <p className="mt-6 text-sm text-lime">{startup.traction}</p>
+              <p className="mt-6 text-sm text-brand">{startup.traction}</p>
               <p className="mt-2 font-mono text-[10px] tracking-[0.14em] text-mute uppercase">
                 {startup.founders} · {startup.batch}
               </p>

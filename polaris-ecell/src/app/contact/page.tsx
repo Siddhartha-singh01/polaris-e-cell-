@@ -19,7 +19,7 @@ export default function ContactPage() {
       />
       <section className="mx-auto grid max-w-7xl gap-4 px-4 pb-24 sm:px-6 md:grid-cols-2">
         <article className="border border-line p-6 sm:p-8">
-          <p className="font-mono text-[10px] tracking-[0.24em] text-lime uppercase">
+          <p className="font-mono text-[10px] tracking-[0.24em] text-brand uppercase">
             Email
           </p>
           <a href={`mailto:${site.email}`} className="mt-3 block text-2xl text-paper">
@@ -27,7 +27,7 @@ export default function ContactPage() {
           </a>
         </article>
         <article className="border border-line p-6 sm:p-8">
-          <p className="font-mono text-[10px] tracking-[0.24em] text-lime uppercase">
+          <p className="font-mono text-[10px] tracking-[0.24em] text-brand uppercase">
             Phone
           </p>
           <a href={`tel:${site.phone.replace(/\s/g, "")}`} className="mt-3 block text-2xl">
@@ -35,7 +35,7 @@ export default function ContactPage() {
           </a>
         </article>
         <article className="border border-line p-6 sm:p-8 md:col-span-2">
-          <p className="font-mono text-[10px] tracking-[0.24em] text-lime uppercase">
+          <p className="font-mono text-[10px] tracking-[0.24em] text-brand uppercase">
             Campus
           </p>
           <p className="mt-3 max-w-xl text-lg leading-8">{site.address}</p>

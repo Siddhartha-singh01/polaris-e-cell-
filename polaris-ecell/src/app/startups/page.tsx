@@ -40,7 +40,7 @@ export default function StartupsPage() {
                 <p className="mt-3 flex-1 text-base leading-7 text-mute">
                   {startup.oneLiner}
                 </p>
-                <p className="mt-6 text-sm text-lime">{startup.traction}</p>
+                <p className="mt-6 text-sm text-brand">{startup.traction}</p>
                 <p className="mt-2 font-mono text-[11px] tracking-[0.14em] text-mute uppercase">
                   {startup.founders} · {startup.batch}
                 </p>
@@ -48,7 +48,7 @@ export default function StartupsPage() {
             </Reveal>
           ))}
         </div>
-        <div className="mt-12 rounded-none border border-lime/40 bg-lime/5 p-6 sm:p-10">
+        <div className="mt-12 rounded-none border border-brand/40 bg-brand/5 p-6 sm:p-10">
           <h2 className="font-display text-3xl font-extrabold">
             Got a company? Get on the wall.
           </h2>

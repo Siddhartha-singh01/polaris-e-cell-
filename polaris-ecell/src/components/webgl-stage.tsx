@@ -38,8 +38,8 @@ const GRID_FRAG = /* glsl */ `
     float fade = 1.0 - smoothstep(6.0, 38.0, dist);
     float pulse = 0.65 + 0.35 * sin(uTime * 0.7 + dist * 0.18);
     vec3 cyan = vec3(0.36, 0.88, 1.0);
-    vec3 lime = vec3(0.78, 0.96, 0.26);
-    vec3 col = mix(cyan, lime, 0.28 + 0.2 * sin(uTime * 0.2));
+    vec3 brand = vec3(1.0, 0.33, 0.0);
+    vec3 col = mix(cyan, brand, 0.28 + 0.2 * sin(uTime * 0.2));
     float a = (grid * 0.55 + major * 0.35) * fade * pulse;
     gl_FragColor = vec4(col * a, a);
   }

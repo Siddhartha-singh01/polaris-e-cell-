@@ -39,7 +39,7 @@ export default function InitiativesPage() {
               </div>
             </Reveal>
             <Reveal delay={0.08}>
-              <p className="font-mono text-[11px] tracking-[0.24em] text-lime uppercase">
+              <p className="font-mono text-[11px] tracking-[0.24em] text-brand uppercase">
                 {item.kicker} · {item.format}
               </p>
               <h2 className="font-display mt-3 text-3xl font-extrabold tracking-tight sm:text-5xl">

@@ -27,7 +27,7 @@ function EventCard({
           className={cn(
             "absolute top-3 left-3 font-mono px-2 py-1 text-[10px] tracking-[0.18em] uppercase",
             event.status === "upcoming"
-              ? "bg-lime text-ink"
+              ? "bg-brand text-ink"
               : "bg-ink text-mute",
           )}
         >
@@ -44,7 +44,7 @@ function EventCard({
         <p className="mt-2 text-sm leading-6 text-mute">{event.blurb}</p>
         <p className="mt-4 text-sm text-paper/80">{event.place}</p>
         {"href" in event && event.href ? (
-          <p className="mt-3 font-mono text-[10px] tracking-[0.18em] text-lime uppercase">
+          <p className="mt-3 font-mono text-[10px] tracking-[0.18em] text-brand uppercase">
             LinkedIn recap →
           </p>
         ) : null}

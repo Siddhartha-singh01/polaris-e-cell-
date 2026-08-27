@@ -16,7 +16,7 @@ export function HomeHero() {
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.15 }}
-              className="font-mono mb-6 text-[11px] tracking-[0.28em] text-lime uppercase"
+              className="font-mono mb-6 text-[11px] tracking-[0.28em] text-brand uppercase"
             >
               Break through constants · BLR · ’26
             </motion.p>
@@ -35,7 +35,7 @@ export function HomeHero() {
               <br />
               WAIT TO
               <br />
-              <span className="text-lime">GRADUATE.</span>
+              <span className="text-brand">GRADUATE.</span>
             </motion.h1>
           </div>
           <motion.div
@@ -79,7 +79,7 @@ export function HomeHero() {
           <p className="font-mono text-[10px] tracking-[0.24em] text-mute uppercase">
             Drag the void · scroll the grid
           </p>
-          <span className="h-10 w-px bg-lime" aria-hidden="true" />
+          <span className="h-10 w-px bg-brand" aria-hidden="true" />
         </div>
       </div>
     </section>

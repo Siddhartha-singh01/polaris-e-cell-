@@ -8,13 +8,13 @@
   --color-paper: #f4f0e6;
   --color-mute: #9a96a8;
   --color-line: rgba(244, 240, 230, 0.12);
-  --color-lime: #c8f542;
+  --color-brand: #FF5500;
   --color-cyan: #5ce1ff;
   --color-hot: #ff4d6d;
   --font-display: var(--font-syne);
   --font-sans: var(--font-outfit);
   --font-mono: var(--font-geist-mono);
-  --shadow-glow: 0 0 80px rgba(200, 245, 66, 0.18);
+  --shadow-glow: 0 0 80px rgba(255, 85, 0, 0.25);
 }
 
 html {
@@ -39,12 +39,12 @@ body {
 }
 
 ::selection {
-  background: var(--color-lime);
-  color: var(--color-ink);
+  background: var(--color-brand);
+  color: var(--color-paper);
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-lime);
+  outline: 2px solid var(--color-brand);
   outline-offset: 3px;
 }
 
@@ -58,7 +58,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-lime);
+  background: var(--color-brand);
   border-radius: 99px;
 }
 

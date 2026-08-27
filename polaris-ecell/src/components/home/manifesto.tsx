@@ -5,7 +5,7 @@ export function HomeManifesto() {
   return (
     <section className="relative z-[2] mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 lg:grid-cols-[1fr_1.15fr] lg:py-28">
       <Reveal>
-        <p className="font-mono text-[11px] tracking-[0.28em] text-lime uppercase">
+        <p className="font-mono text-[11px] tracking-[0.28em] text-brand uppercase">
           001 · Manifesto
         </p>
         <h2 className="font-display mt-4 text-4xl leading-[0.95] font-extrabold tracking-tight sm:text-6xl">
@@ -28,7 +28,7 @@ export function HomeManifesto() {
         </p>
         <Link
           href="/about"
-          className="mt-8 inline-flex font-mono text-[11px] tracking-[0.22em] text-lime uppercase"
+          className="mt-8 inline-flex font-mono text-[11px] tracking-[0.22em] text-brand uppercase"
         >
           Read the lore →
         </Link>

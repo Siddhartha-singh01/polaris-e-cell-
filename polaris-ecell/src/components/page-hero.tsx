@@ -27,7 +27,7 @@ export function PageHero({
       </div>
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal>
-          <p className="font-mono text-[11px] tracking-[0.32em] text-lime uppercase">
+          <p className="font-mono text-[11px] tracking-[0.32em] text-brand uppercase">
             {kicker}
           </p>
           <h1 className="font-display mt-4 max-w-4xl text-4xl leading-[0.95] font-extrabold tracking-tight sm:text-6xl lg:text-7xl">

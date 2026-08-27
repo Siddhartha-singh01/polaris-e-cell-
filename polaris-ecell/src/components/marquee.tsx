@@ -27,7 +27,7 @@ export function Marquee({
             className="font-display flex items-center gap-8 text-2xl font-extrabold tracking-tight text-paper sm:text-4xl"
           >
             {item}
-            <span className="text-lime" aria-hidden="true">
+            <span className="text-brand" aria-hidden="true">
               ✦
             </span>
           </span>

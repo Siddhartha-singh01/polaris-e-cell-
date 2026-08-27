@@ -9,7 +9,7 @@ export function HomeSignal() {
     <section className="relative z-[2] border-y border-line bg-ink/45 py-20 backdrop-blur-[2px] sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal>
-          <p className="font-mono text-[11px] tracking-[0.28em] text-lime uppercase">
+          <p className="font-mono text-[11px] tracking-[0.28em] text-brand uppercase">
             Already in the room
           </p>
           <h2 className="font-display mt-4 max-w-3xl text-4xl font-extrabold tracking-tight sm:text-5xl">
@@ -17,11 +17,11 @@ export function HomeSignal() {
           </h2>
         </Reveal>
 
-        <Reveal delay={0.08} className="mt-10 border border-lime/30 bg-ink p-6 sm:p-10">
+        <Reveal delay={0.08} className="mt-10 border border-brand/30 bg-ink p-6 sm:p-10">
           <p className="font-display text-2xl leading-snug font-extrabold tracking-tight text-paper sm:text-3xl">
             “{ycQuote.text}”
           </p>
-          <p className="mt-6 font-mono text-[11px] tracking-[0.2em] text-lime uppercase">
+          <p className="mt-6 font-mono text-[11px] tracking-[0.2em] text-brand uppercase">
             {ycQuote.name} · {ycQuote.org}
           </p>
         </Reveal>
@@ -48,7 +48,7 @@ export function HomeSignal() {
                   />
                   <div className="absolute inset-0 bg-linear-to-t from-ink via-ink/70 to-ink/20" />
                   <div className="relative flex h-full flex-col justify-end p-5">
-                    <p className="font-mono text-[10px] tracking-[0.22em] text-lime uppercase">
+                    <p className="font-mono text-[10px] tracking-[0.22em] text-brand uppercase">
                       {item.kicker} · {item.date}
                     </p>
                     <h3 className="font-display mt-2 text-2xl font-extrabold">
@@ -57,7 +57,7 @@ export function HomeSignal() {
                     <p className="mt-2 text-sm leading-6 text-paper/75">
                       {item.blurb}
                     </p>
-                    <p className="mt-4 font-mono text-[10px] tracking-[0.2em] text-mute uppercase group-hover:text-lime">
+                    <p className="mt-4 font-mono text-[10px] tracking-[0.2em] text-mute uppercase group-hover:text-brand">
                       Open the post →
                     </p>
                   </div>

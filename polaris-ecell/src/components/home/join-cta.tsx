@@ -7,7 +7,7 @@ export function HomeJoinCta() {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(200,245,66,0.12),transparent_60%)]" />
       <div className="relative mx-auto max-w-7xl px-4 py-24 text-center sm:px-6 sm:py-32">
         <Reveal>
-          <p className="font-mono text-[11px] tracking-[0.28em] text-lime uppercase">
+          <p className="font-mono text-[11px] tracking-[0.28em] text-brand uppercase">
             006 · Apply
           </p>
           <h2 className="font-display mx-auto mt-4 max-w-3xl text-4xl leading-[0.95] font-extrabold tracking-tight sm:text-6xl lg:text-7xl">

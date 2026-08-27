@@ -12,7 +12,7 @@ export function HomeStats() {
             delay={index * 0.06}
             className="border-line px-5 py-10 sm:border-r sm:px-8 sm:[&:nth-child(2n)]:border-r-0 lg:[&:nth-child(2n)]:border-r lg:[&:nth-child(4n)]:border-r-0"
           >
-            <p className="font-display text-4xl font-extrabold tracking-tight text-lime sm:text-5xl">
+            <p className="font-display text-4xl font-extrabold tracking-tight text-brand sm:text-5xl">
               <CountUp
                 value={stat.value}
                 prefix={"prefix" in stat ? stat.prefix : ""}

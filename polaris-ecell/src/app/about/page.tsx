@@ -64,7 +64,7 @@ export default function AboutPage() {
               key={track}
               className="border-line px-6 py-12 md:border-r md:last:border-r-0"
             >
-              <p className="font-mono text-[10px] tracking-[0.24em] text-lime uppercase">
+              <p className="font-mono text-[10px] tracking-[0.24em] text-brand uppercase">
                 Track
               </p>
               <h3 className="font-display mt-3 text-2xl font-extrabold">
@@ -81,7 +81,7 @@ export default function AboutPage() {
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6">
         <Reveal>
-          <p className="font-mono text-[11px] tracking-[0.28em] text-lime uppercase">
+          <p className="font-mono text-[11px] tracking-[0.28em] text-brand uppercase">
             Already in the building
           </p>
           <h2 className="font-display mt-4 max-w-2xl text-3xl font-extrabold tracking-tight sm:text-5xl">

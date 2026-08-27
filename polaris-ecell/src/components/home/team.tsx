@@ -8,7 +8,7 @@ export function HomeTeam() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="font-mono text-[11px] tracking-[0.28em] text-lime uppercase">
+            <p className="font-mono text-[11px] tracking-[0.28em] text-brand uppercase">
               007 · People
             </p>
             <h2 className="font-display mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
@@ -17,7 +17,7 @@ export function HomeTeam() {
           </div>
           <Link
             href="/team"
-            className="font-mono text-[11px] tracking-[0.2em] text-mute uppercase hover:text-lime"
+            className="font-mono text-[11px] tracking-[0.2em] text-mute uppercase hover:text-brand"
           >
             Full team →
           </Link>

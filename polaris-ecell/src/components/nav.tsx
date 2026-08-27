@@ -35,7 +35,7 @@ function NavBar({ pathname }: { pathname: string }) {
     <>
       <a
         href="#content"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[120] focus:bg-lime focus:px-4 focus:py-2 focus:text-ink"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[120] focus:bg-brand focus:px-4 focus:py-2 focus:text-ink"
       >
         Skip to content
       </a>
@@ -58,7 +58,7 @@ function NavBar({ pathname }: { pathname: string }) {
                 className={cn(
                   "font-mono text-[11px] tracking-[0.22em] uppercase transition-colors",
                   pathname === link.href
-                    ? "text-lime"
+                    ? "text-brand"
                     : "text-mute hover:text-paper",
                 )}
               >
@@ -70,7 +70,7 @@ function NavBar({ pathname }: { pathname: string }) {
             <Link
               href="/join"
               data-cursor="hover"
-              className="hidden min-h-10 items-center rounded-full bg-lime px-4 font-mono text-[11px] tracking-[0.18em] text-ink uppercase sm:inline-flex"
+              className="hidden min-h-10 items-center rounded-full bg-brand px-4 font-mono text-[11px] tracking-[0.18em] text-ink uppercase sm:inline-flex"
             >
               Join
             </Link>
@@ -126,7 +126,7 @@ function NavBar({ pathname }: { pathname: string }) {
               ))}
               <Link
                 href="/join"
-                className="font-display mt-6 text-5xl font-extrabold tracking-tight text-lime"
+                className="font-display mt-6 text-5xl font-extrabold tracking-tight text-brand"
               >
                 Join
               </Link>

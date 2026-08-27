@@ -74,8 +74,8 @@ export function JoinForm() {
 
   if (status === "ok") {
     return (
-      <div className="border border-lime bg-lime/10 p-8">
-        <p className="font-mono text-[11px] tracking-[0.24em] text-lime uppercase">
+      <div className="border border-brand bg-brand/10 p-8">
+        <p className="font-mono text-[11px] tracking-[0.24em] text-brand uppercase">
           Signal received
         </p>
         <h2 className="font-display mt-3 text-3xl font-extrabold">
@@ -202,7 +202,7 @@ export function JoinForm() {
       <button
         type="submit"
         disabled={status === "loading"}
-        className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-lime px-6 text-sm font-semibold tracking-wide text-ink uppercase disabled:opacity-60 sm:w-auto"
+        className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-brand px-6 text-sm font-semibold tracking-wide text-ink uppercase disabled:opacity-60 sm:w-auto"
       >
         {status === "loading" ? "Sending…" : "Send it"}
       </button>
@@ -211,7 +211,7 @@ export function JoinForm() {
 }
 
 const inputClass =
-  "w-full border border-line bg-ink px-4 py-3 text-sm text-paper outline-none transition-colors focus:border-lime";
+  "w-full border border-line bg-ink px-4 py-3 text-sm text-paper outline-none transition-colors focus:border-brand";
 
 function Field({
   label,

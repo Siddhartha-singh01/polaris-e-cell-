@@ -9,7 +9,7 @@ export function HomeEvents() {
   return (
     <section className="relative z-[2] mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28">
       <Reveal>
-        <p className="font-mono text-[11px] tracking-[0.28em] text-lime uppercase">
+        <p className="font-mono text-[11px] tracking-[0.28em] text-brand uppercase">
           005 · Calendar
         </p>
         <h2 className="font-display mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
@@ -38,13 +38,13 @@ export function HomeEvents() {
                 />
               </div>
               <div>
-                <h3 className="font-display text-2xl font-extrabold group-hover:text-lime">
+                <h3 className="font-display text-2xl font-extrabold group-hover:text-brand">
                   {event.title}
                 </h3>
                 <p className="mt-1 text-sm text-mute">{event.place}</p>
               </div>
             </div>
-            <p className="font-mono text-right text-[11px] tracking-[0.2em] text-lime uppercase">
+            <p className="font-mono text-right text-[11px] tracking-[0.2em] text-brand uppercase">
               RSVP →
             </p>
           </Link>

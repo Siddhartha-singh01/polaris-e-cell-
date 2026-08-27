@@ -3,7 +3,7 @@ import { MagneticButton } from "@/components/magnetic-button";
 export default function NotFound() {
   return (
     <section className="flex min-h-[80dvh] flex-col justify-end px-4 pt-28 pb-16 sm:px-6">
-      <p className="font-mono text-[11px] tracking-[0.28em] text-lime uppercase">
+      <p className="font-mono text-[11px] tracking-[0.28em] text-brand uppercase">
         404 · lost in the void
       </p>
       <h1 className="font-display mt-4 max-w-3xl text-5xl leading-[0.9] font-extrabold tracking-tight sm:text-7xl">

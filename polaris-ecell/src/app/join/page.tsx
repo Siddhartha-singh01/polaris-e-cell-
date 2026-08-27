@@ -18,7 +18,7 @@ export default function JoinPage() {
       />
       <section className="mx-auto grid max-w-7xl gap-12 px-4 pb-24 sm:px-6 lg:grid-cols-[1fr_1.1fr]">
         <div>
-          <p className="font-mono text-[11px] tracking-[0.24em] text-lime uppercase">
+          <p className="font-mono text-[11px] tracking-[0.24em] text-brand uppercase">
             What happens next
           </p>
           <ol className="mt-6 space-y-5 text-sm leading-7 text-mute">

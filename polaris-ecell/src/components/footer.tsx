@@ -21,7 +21,7 @@ export function Footer() {
             The founder club of a Gen Z engineering college. We start companies
             before convocation. Bengaluru.
           </p>
-          <p className="mt-6 font-mono text-[11px] tracking-[0.16em] text-lime uppercase">
+          <p className="mt-6 font-mono text-[11px] tracking-[0.16em] text-brand uppercase">
             {site.email}
           </p>
         </div>
@@ -34,19 +34,19 @@ export function Footer() {
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="text-sm text-paper/90 hover:text-lime"
+                  className="text-sm text-paper/90 hover:text-brand"
                 >
                   {link.label}
                 </Link>
               </li>
             ))}
             <li>
-              <Link href="/join" className="text-sm text-lime">
+              <Link href="/join" className="text-sm text-brand">
                 Join the cell
               </Link>
             </li>
             <li>
-              <Link href="/contact" className="text-sm text-paper/90 hover:text-lime">
+              <Link href="/contact" className="text-sm text-paper/90 hover:text-brand">
                 Contact
               </Link>
             </li>
@@ -59,13 +59,13 @@ export function Footer() {
           <p className="mt-4 text-sm leading-7 text-mute">{site.address}</p>
           <p className="mt-3 text-sm text-paper">{site.phone}</p>
           <div className="mt-5 flex gap-4 font-mono text-[11px] tracking-[0.18em] uppercase">
-            <a href={site.instagram} className="hover:text-lime">
+            <a href={site.instagram} className="hover:text-brand">
               IG
             </a>
-            <a href={site.linkedin} className="hover:text-lime">
+            <a href={site.linkedin} className="hover:text-brand">
               LinkedIn
             </a>
-            <a href={site.collegeUrl} className="hover:text-lime">
+            <a href={site.collegeUrl} className="hover:text-brand">
               Campus
             </a>
           </div>

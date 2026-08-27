@@ -56,7 +56,7 @@ export function Preloader() {
             <p className="font-display text-4xl font-extrabold tracking-tight text-paper sm:text-6xl">
               {FRAMES[frame]}
             </p>
-            <p className="font-mono text-[11px] tracking-[0.3em] text-lime uppercase">
+            <p className="font-mono text-[11px] tracking-[0.3em] text-brand uppercase">
               break through constants
             </p>
           </div>
@@ -67,7 +67,7 @@ export function Preloader() {
             </div>
             <div className="h-[2px] w-full bg-ink-3">
               <motion.div
-                className="h-full bg-lime"
+                className="h-full bg-brand"
                 animate={{ width: `${progress}%` }}
                 transition={{ duration: 0.12 }}
               />

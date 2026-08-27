@@ -10,7 +10,7 @@ export function HomeInitiatives() {
     <section className="relative z-[2] mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28">
       <Reveal className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
-          <p className="font-mono text-[11px] tracking-[0.28em] text-lime uppercase">
+          <p className="font-mono text-[11px] tracking-[0.28em] text-brand uppercase">
             003 · Initiatives
           </p>
           <h2 className="font-display mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
@@ -19,7 +19,7 @@ export function HomeInitiatives() {
         </div>
         <Link
           href="/initiatives"
-          className="font-mono text-[11px] tracking-[0.2em] text-mute uppercase hover:text-lime"
+          className="font-mono text-[11px] tracking-[0.2em] text-mute uppercase hover:text-brand"
         >
           See all →
         </Link>
@@ -49,7 +49,7 @@ export function HomeInitiatives() {
                 />
                 <div className="absolute inset-0 bg-linear-to-t from-ink via-ink/50 to-transparent" />
                 <div className="relative flex h-full min-h-56 flex-col justify-end p-5 sm:p-6">
-                  <p className="font-mono text-[10px] tracking-[0.24em] text-lime uppercase">
+                  <p className="font-mono text-[10px] tracking-[0.24em] text-brand uppercase">
                     {item.kicker}
                   </p>
                   <h3 className="font-display mt-2 text-2xl font-extrabold sm:text-3xl">
