@@ -1,0 +1,10 @@
+{
+  "name": "polaris-ecell-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix polaris-ecell",
+    "build": "npm run build --prefix polaris-ecell",
+    "start": "npm run start --prefix polaris-ecell",
+    "lint": "npm run lint --prefix polaris-ecell"
+  }
+}
