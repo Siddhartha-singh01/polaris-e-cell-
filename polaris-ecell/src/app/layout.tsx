@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     apple: "/images/ecell-logo.jpeg",
   },
   openGraph: {
-    title: `${site.name} — ${site.tagline}`,
+    title: `${site.name} · ${site.tagline}`,
     description: site.description,
     type: "website",
     locale: "en_IN",

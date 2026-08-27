@@ -50,7 +50,7 @@ export function Preloader() {
             <LogoMark
               size={320}
               priority
-              alt="E-Cell Polaris — Break through constants"
+              alt="E-Cell Polaris · Break through constants"
               className="h-40 w-40 sm:h-52 sm:w-52"
             />
             <p className="font-display text-4xl font-extrabold tracking-tight text-paper sm:text-6xl">

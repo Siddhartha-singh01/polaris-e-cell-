@@ -67,7 +67,7 @@ function EventCard({
 
 export const metadata: Metadata = {
   title: "Events",
-  description: "VibeCon, Demo Day, Pitch Night, Polar Summit — E-Cell Polaris.",
+  description: "VibeCon, Demo Day, Pitch Night, Polar Summit · E-Cell Polaris.",
 };
 
 export default function EventsPage() {
